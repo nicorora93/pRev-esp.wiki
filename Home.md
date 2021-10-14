@@ -1,11 +1,15 @@
+
 # ¿Quiénes somos?
 
 Somos un grupo de Residentes y ex-residentes de Medicina Preventiva y Salud Pública que pretende compartir los conocimientos en el uso del software R para desarrollar las habilidades en el uso de R en el ámbito profesional
+
+![](https://user-images.githubusercontent.com/61423142/134170723-5875d78f-6722-4627-aa67-7ed8b8099012.PNG)
 
 
 
 
 # Misión, visión y valores
+
 
 ### MISIÓN
 
